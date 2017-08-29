@@ -22,3 +22,7 @@ See [[Installation]].
 
 This mod can be safely removed at any time without affecting saved games.
 For details see [[Installation]].
+
+# Chromatic Aberration
+
+The quality settings "High" and "Ultra" of **The Long Dark** use Chromatic Aberration, which slightly blurs everything - including the night sky. I suggest using [Disable-Chromatic-Aberration](https://github.com/WulfMarius/Disable-Chromatic-Aberration/wiki) to disable this.
