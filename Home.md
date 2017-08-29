@@ -14,3 +14,6 @@ This mod replaces the default stars and moon at night with more crisp, detailed 
 Using the [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console) it is possible to toggle between the default implementation and Better-Night-Sky using the command `toggle-night-sky`.
 
 This setting will revert back to Better-Night-Sky after restarting.
+
+# Installation
+See [[Installation]].
