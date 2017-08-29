@@ -17,3 +17,8 @@ This setting will revert back to Better-Night-Sky after restarting.
 
 # Installation
 See [[Installation]].
+
+# Removal
+
+This mod can be safely removed at any time without affecting saved games.
+For details see [[Installation]].
