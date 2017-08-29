@@ -12,7 +12,7 @@ The current version of both files can always be found under [Releases](https://g
 
 Using this mod requires the [ModLoader](https://github.com/zeobviouslyfakeacc/ModLoaderInstaller/releases/latest) (or a similar tool) for injection into the game. Install it according to its instructions before installing this mod.
 
-### DeveloperConsole
+# DeveloperConsole
 If you want / need to toggle between the default implementation and Better-Night-Sky, you will also want [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console), but this is not a strict requirement.
 
 # Installation
