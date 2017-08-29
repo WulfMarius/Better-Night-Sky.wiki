@@ -24,5 +24,3 @@ Copy "Better-Night-Sky.dll" and "better-night-sky" into the "mods" folder (if yo
 Delete "Better-Night-Sky.dll" and "better-night-sky" from the "mods" folder (if you're using ModLoader).
 
 It is possible to temporarily disable Better-Night-Sky by modifying the DLLs extension to something else (e.g. ".dll_"). This will prevent the ModLoader from loading the DLL and the Asset Bundle alone will not affect anything.
-
-Note that renaming/removing the Asset Bundle without renaming/removing the DLL will cause Better-Night-Sky to fail at startup.
